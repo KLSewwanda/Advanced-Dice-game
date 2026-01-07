@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dice Battle Royale</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="header">
+      <h1>🎲 Dice Battle Royale 🎲</h1>
+      <div class="player-names-section">
+        <div class="name-input-group">
+          <label for="player1Name">Player 1:</label>
+          <input
+            type="text"
+            id="player1Name"
+            placeholder="Enter name"
+            maxlength="15"
+          />
+        </div>
+        <div class="name-input-group">
+          <label for="player2Name">Player 2:</label>
+          <input
+            type="text"
+            id="player2Name"
+            placeholder="Enter name"
+            maxlength="15"
+          />
+        </div>
+      </div>
+      <div class="game-mode-selector">
+        <button class="mode-btn active" data-mode="single">Single Round</button>
+        <button class="mode-btn" data-mode="best-of">Best of 5</button>
+        <button class="mode-btn" data-mode="target">First to 20</button>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="game-board">
+        <div class="round-indicator" id="roundIndicator"></div>
+        <div class="result" id="result">Click Roll to Start!</div>
+
+        <div class="players" id="playersContainer">
+          <div class="player" id="player1">
+            <div class="player-name" id="p1Name">Player 1</div>
+            <div class="player-score">
+              Total Score: <span id="p1Score">0</span>
+            </div>
+            <div class="dice-container">
+              <div class="dice" id="dice1">?</div>
+            </div>
+            <div class="player-score">
+              Rounds Won: <span id="p1Rounds">0</span>
+            </div>
+          </div>
+
+          <div class="player" id="player2">
+            <div class="player-name" id="p2Name">Player 2</div>
+            <div class="player-score">
+              Total Score: <span id="p2Score">0</span>
+            </div>
+            <div class="dice-container">
+              <div class="dice" id="dice2">?</div>
+            </div>
+            <div class="player-score">
+              Rounds Won: <span id="p2Rounds">0</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button class="btn btn-primary" id="rollBtn">🎲 Roll Dice</button>
+          <button class="btn btn-secondary" id="resetBtn">🔄 New Game</button>
+        </div>
+
+        <div class="stats">
+          <div class="stat-item">
+            <div class="stat-label">Total Rolls</div>
+            <div class="stat-value" id="totalRolls">0</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-label">Draws</div>
+            <div class="stat-value" id="totalDraws">0</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-label">Current Streak</div>
+            <div class="stat-value" id="currentStreak">0</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>🎮 Built with JavaScript | Roll the dice and test your luck! 🎲</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
